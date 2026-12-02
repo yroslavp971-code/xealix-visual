@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "xealix-visual",
+  "version": "${version}",
+  "name": "Xealix Visual",
+  "description": "Monochrome anarchy visual client mod for Minecraft 1.20.1 by Anti Rai.",
+  "authors": [
+    "Anti Rai"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.antirai.xealix.XealixClient"
+    ]
+  },
+  "mixins": [
+    "xealix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
